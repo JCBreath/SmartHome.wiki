@@ -20,3 +20,5 @@ function getIPAdress(){
 }
 ```
 From [CNBlog](https://www.cnblogs.com/koala0521/p/7845968.html)
+
+#### Add Chinese messages
