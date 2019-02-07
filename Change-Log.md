@@ -1,3 +1,35 @@
+### 2/7/2019
+
+#### Crawler referer in request headers
+Resolve rejections from the server
+```js
+var options = {
+	hostname: 'd1.weather.com.cn',
+	port: 80,
+	path: '/weather_index/101210401.html?_=1549535812225',
+	//path: '/dingzhi/101210401.html?_=1549535812176',
+	method: 'GET',
+	headers: {
+		'Accept-Encoding':'utf-8',
+		'Referer':'http://www.weather.com.cn/'
+	}
+}
+```
+
+#### Crawler request encoding
+Resolve stream encoding from raw hex buffer to UTF-8
+```js
+var req = http.get(options, function(res) {
+	res.setEncoding("utf-8");
+	res.on('data', function(chunk) {
+		console.log(chunk);
+	});
+});
+```
+
+
+
+
 ### 2/5/2019
 #### Local jquery file in `index.html`
 ```js
