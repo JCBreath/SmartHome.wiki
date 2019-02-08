@@ -1,3 +1,11 @@
+### 2/8/2019
+#### Device database structure
+
+| Device ID | Device Name | Device Category | Device Address | Room ID (or Room Name) |
+| ------ | ------ | ------ | ------ | ------ |  
+| 1010101   | Main Light  | Smart Light (01)| 1A11012390     | 101                    |  
+| 1010301   | Main AC     | AC (03)         | 2C00117640     | 101                    |  
+
 ### 2/7/2019
 
 #### Crawler referer in request headers
