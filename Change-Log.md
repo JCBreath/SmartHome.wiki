@@ -1,10 +1,37 @@
 ### 2/8/2019
+
+#### Room database structure
+|Room ID|Room Name|Level|
+|------|------|------|
+|101|Living Room|1|
+|201|Bedroom|2|
+
 #### Device database structure
 
 | Device ID | Device Name | Device Category | Device Address | Room ID (or Room Name) |
 | ------ | ------ | ------ | ------ | ------ |  
 | 1010101   | Main Light  | Smart Light (01)| 1A11012390     | 101                    |  
 | 1010301   | Main AC     | AC (03)         | 2C00117640     | 101                    |  
+
+#### Operation database structure (AutoGen)
+
+|Operation ID|Operation Name|Code|
+|------|------|------|
+|101010100|On|1A110123900100010F|
+|101010100|Off|1A110123900000010F|
+
+#### Room ID Rule
+||Level Number|Room Number|
+|------|------|------|
+|Digit|1|2|
+|Example|1|01|
+|Explain|Level 1|Room #1|
+
+#### Device ID Rule
+||Room ID|Category ID|Device Number|
+|------|------|------|------|
+|Digit|3|2|2|
+|Example|101|01|01|
 
 ### 2/7/2019
 
@@ -62,3 +89,6 @@ function getIPAdress(){
 From [CNBlog](https://www.cnblogs.com/cymhappy/p/4560901.html)
 
 #### Add Chinese messages
+
+
+### Previous log has been stored on OneNote.
