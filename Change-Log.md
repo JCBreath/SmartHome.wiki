@@ -33,6 +33,10 @@
 |Digit|3|2|2|
 |Example|101|01|01|
 
+#### SQLite3 in VS
+
+In NuGet, search SQLite
+
 ### 2/7/2019
 
 #### Crawler referer in request headers
