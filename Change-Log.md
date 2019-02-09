@@ -1,3 +1,17 @@
+### 2/9/2019
+#### Get the DisplayMember text of the selected item
+```c#
+roomList.GetItemText(roomList.SelectedItem)
+```
+
+#### Bind ListBox/ComboBox/DataGridView with database
+```c#
+SQLiteDataAdapter deviceDBAdapter = new SQLiteDataAdapter("SELECT * FROM DEVICE_TABLE", dbConnection);
+DataTable deviceDT = new DataTable();
+deviceDBAdapter.Fill(deviceDT);
+deviceDataGridView.DataSource = deviceDT;
+```
+
 ### 2/8/2019
 
 #### Room database structure
