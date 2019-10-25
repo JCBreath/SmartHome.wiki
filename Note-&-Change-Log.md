@@ -1,3 +1,45 @@
+### 8/10/2019
+#### Test successful
+* The smart home system and the redirect service are alive for the whole test
+#### Added wall-mount switch control and editing functions
+```js
+rs485.Start(OnData);
+```
+```js
+var _switch = data.switches[switch_id];
+var _switch_case = _switch.cases[switch_case];
+var action_type = _switch_case.code.substring(0, 1);		
+if(action_type == 'D') {
+	var action_code = _switch_case.code.substring(1, 7);
+	if(action_code.substring(4, 6)) {
+		SwitchDevice(action_code.substring(0, 4), action_code.substring(4, 6));
+	} else {
+		ToggleDevice(action_code.substring(0, 4));
+	}
+} else if(action_type == 'S') {}
+```
+### 8/1/2019
+#### A 10-day tour - the first reliability test
+* Garden watering and monitoring devices installed and added to the system
+* Redirect service implemented and started on a public server
+### 7/18/2019
+#### Reorganized [modules](https://github.com/JCBreath/SmartHome/tree/master/modules)
+* Now modules are packed in seperate files
+### 7/10/2019
+#### Basic device control
+* Full list of available devices  
+* Basic toggle button style
+* Simple toggle commands
+* Change most English words to Chinese for my parents
+#### Keep [XLSX](https://github.com/JCBreath/SmartHome/blob/master/modules/xlsx.js) loading & saving function
+```js
+var xlsx = require("./modules/xlsx");
+```
+#### Additional [MangoDB](https://github.com/JCBreath/SmartHome/blob/master/modules/mongo.js), JSON options
+```js
+var mongo = require("./modules/mongo");
+```
+
 ### 2/9/2019
 #### Get the DisplayMember text of the selected item
 ```c#
