@@ -1,6 +1,4 @@
-### 8/10/2019
-#### Test successful
-* The smart home system and the redirect service are alive for the whole test
+### 8/13/2019
 #### Added wall-mount switch control and editing functions
 ```js
 rs485.Start(OnData);
@@ -18,6 +16,9 @@ if(action_type == 'D') {
 	}
 } else if(action_type == 'S') {}
 ```
+### 8/10/2019
+#### Test successful
+* The smart home system and the redirect service are alive for the whole test
 ### 8/1/2019
 #### A 10-day tour - the first reliability test
 * Garden watering and monitoring devices installed and added to the system
